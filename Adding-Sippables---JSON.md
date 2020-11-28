@@ -43,8 +43,13 @@ The key to this object specifies the StatusEffect that's going to be applied to 
 "modid:id" - Specifies a single, specific StatusEffect.
 "id" - Specifies a single, specific StatusEffect with the `minecraft` modid.
 ```
-### "duration" - JsonPrimitive, int
-Specifies the duration of the StatusEffect.
+### "duration" - JsonPrimitive, String
+Specifies the duration of the StatusEffect. The letter at the end specifies how long the effect actually lasts.
+##### Examples:
+##### "1t" = 1 tick, effectively instant. Also the default value.
+##### "1s" = 1 second (Equivalent of 20t).
+##### "1m" = 1 minute (Equivalent of 1200t).
+##### "1h" = 1 hour (Equivalent of 72000t).
 ### "level" - JsonPrimitive, int
 Specifies the level/amplifier of the StatusEffect. Friendly reminder that 0 is the default, and 1 is actually stronger than 0.
 ### "showParticles" - JsonPrimitive, boolean
